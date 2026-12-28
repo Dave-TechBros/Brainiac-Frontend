@@ -57,14 +57,17 @@ The frontend defaults to mock mode. Key config (`src/services/config.ts`):
 
 - `VITE_USE_MOCK_DATA` — defaults to `true` (mock mode). Set to `false` to use real API.
 - `VITE_API_BASE_URL` — API base URL (default `/api/v1`)
-- `VITE_WS_BASE_URL` — WebSocket base URL
+- `VITE_WS_BASE_URL` — WebSocket base URL (reserved)
 
-Example:
+Copy `/.env.example` for reference. For the deployed backend (Render), set:
 
 ```bash
 VITE_USE_MOCK_DATA=false
-VITE_API_BASE_URL=http://localhost:3000/api/v1
+VITE_API_BASE_URL=https://brainiac-backend-jhpo.onrender.com/api/v1
+VITE_WS_BASE_URL=wss://brainiac-backend-jhpo.onrender.com
 ```
+
+Set these as build-time environment variables in your frontend host (e.g. Vercel) and redeploy. CORS must allow your frontend origin on the backend (`CORS_ORIGINS`).
 
 ## Project structure
 

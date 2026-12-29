@@ -63,45 +63,44 @@ export function PostCard({ post, showComments = false, compact = false }: {
         </div>
       )}
       <div className="p-4 sm:p-5">
-        <div className="flex items-start gap-3">
-          <Link to={`/profile/${current.authorId}`} className="shrink-0">
+        <div className="relative">
+          <Link to={`/profile/${current.authorId}`} className="float-left mr-3 mt-0.5">
             <Avatar name={author?.fullName ?? 'Member'} src={author?.avatarUrl} size="md" />
           </Link>
-          <div className="min-w-0 flex-1">
-            <div className="flex items-start justify-between gap-2">
-              <div className="min-w-0">
-                <div className="flex items-center gap-1.5">
-                  <Link to={`/profile/${current.authorId}`} className="truncate text-sm font-semibold text-ink hover:text-brand-ink hover:underline">
-                    {author?.fullName ?? 'Member'}
-                  </Link>
-                  {author?.verified && <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-brand" aria-label="Verified" />}
-                </div>
-                <p className="truncate text-xs text-muted">{author?.headline ?? 'Brainiac member'}</p>
-                <p className="mt-0.5 font-mono text-2xs uppercase tracking-[0.08em] text-muted">
-                  {formatRelativeTime(current.createdAt)} · {current.visibility === 'public' ? 'Public' : 'Connections only'}
-                </p>
+          <div className="flex items-start justify-between gap-2">
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5">
+                <Link to={`/profile/${current.authorId}`} className="truncate text-sm font-semibold text-ink hover:text-brand-ink hover:underline">
+                  {author?.fullName ?? 'Member'}
+                </Link>
+                {author?.verified && <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-brand" aria-label="Verified" />}
               </div>
-              <Menu
-                trigger={<MoreHorizontal className="h-5 w-5" />}
-                items={[
-                  ...(isOwner ? [
-                    { label: 'Edit post', icon: <Pencil className="h-4 w-4" />, onClick: () => navigate(`/posts/${current.id}/edit`) },
-                    { label: 'Delete post', icon: <Trash2 className="h-4 w-4" />, danger: true, onClick: handleDelete },
-                  ] : []),
-                  { label: 'Copy link', icon: <ExternalLink className="h-4 w-4" />, onClick: () => setShareOpen(true) },
-                  ...(!isOwner ? [{ label: 'Report post', icon: <Flag className="h-4 w-4" />, danger: true, onClick: () => setReportOpen(true) }] : []),
-                ]}
-              />
+              <p className="truncate text-xs text-muted">{author?.headline ?? 'Brainiac member'}</p>
+              <p className="mt-0.5 font-mono text-2xs uppercase tracking-[0.08em] text-muted">
+                {formatRelativeTime(current.createdAt)} · {current.visibility === 'public' ? 'Public' : 'Connections only'}
+              </p>
             </div>
-            <p className="mt-3 whitespace-pre-wrap text-[15px] leading-7 text-ink">{current.content}</p>
-            {current.topics.length > 0 && (
-              <div className="mt-3 flex flex-wrap gap-1.5">
-                {current.topics.map((topic) => (
-                  <Link key={topic} to={`/explore?q=${encodeURIComponent(topic)}`} className="rounded-full border border-line bg-elevated px-2.5 py-1 text-xs font-medium text-brand-ink hover:border-brand/25 hover:bg-brand-soft">#{topic.replace(/\s+/g, '')}</Link>
-                ))}
-              </div>
-            )}
+            <Menu
+              trigger={<MoreHorizontal className="h-5 w-5" />}
+              items={[
+                ...(isOwner ? [
+                  { label: 'Edit post', icon: <Pencil className="h-4 w-4" />, onClick: () => navigate(`/posts/${current.id}/edit`) },
+                  { label: 'Delete post', icon: <Trash2 className="h-4 w-4" />, danger: true, onClick: handleDelete },
+                ] : []),
+                { label: 'Copy link', icon: <ExternalLink className="h-4 w-4" />, onClick: () => setShareOpen(true) },
+                ...(!isOwner ? [{ label: 'Report post', icon: <Flag className="h-4 w-4" />, danger: true, onClick: () => setReportOpen(true) }] : []),
+              ]}
+            />
           </div>
+          <p className="mt-3 whitespace-pre-wrap text-[15px] leading-7 text-ink">{current.content}</p>
+          {current.topics.length > 0 && (
+            <div className="mt-3 flex flex-wrap gap-1.5">
+              {current.topics.map((topic) => (
+                <Link key={topic} to={`/explore?q=${encodeURIComponent(topic)}`} className="rounded-full border border-line bg-elevated px-2.5 py-1 text-xs font-medium text-brand-ink hover:border-brand/25 hover:bg-brand-soft">#{topic.replace(/\s+/g, '')}</Link>
+              ))}
+            </div>
+          )}
+          <div className="clear-left" />
         </div>
 
         <div className="mt-4 flex items-center justify-between section-rule pt-3 text-2xs font-mono uppercase tracking-[0.08em] text-muted">

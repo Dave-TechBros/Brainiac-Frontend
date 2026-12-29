@@ -7,7 +7,7 @@ export default function CreateIdeaPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Publish"
+        eyebrow="Publish"
         title="Publish an idea"
         description="Add a structured opportunity to the Brainiac marketplace."
       />

@@ -37,7 +37,7 @@ export default function ConnectionRequestsPage() {
       <div className="section-rule pb-3">
         <Link to="/network" className="inline-flex items-center gap-1.5 text-sm font-medium text-muted hover:text-ink"><ArrowLeft className="h-4 w-4" /> Back to network</Link>
       </div>
-      <PageHeader eyebrow="02 / Network" title="Connection requests" description="Review people who want to connect with you." />
+      <PageHeader eyebrow="Network" title="Connection requests" description="Review people who want to connect with you." />
 
       {isLoading ? (
         <Card className="editorial-frame p-5 space-y-4">{Array.from({ length: 2 }).map((_, i) => <Skeleton key={i} className="h-20 w-full" />)}</Card>

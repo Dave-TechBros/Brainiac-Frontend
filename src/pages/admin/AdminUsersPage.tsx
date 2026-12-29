@@ -11,7 +11,7 @@ export default function AdminUsersPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="02 / Directory" title="User management" description="Directory of registered Brainiac accounts." />
+      <PageHeader eyebrow="Directory" title="User management" description="Directory of registered Brainiac accounts." />
       <Card className="editorial-frame p-4">
         <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name, email or state" aria-label="Search users" />
         <div className="mt-4 divide-y divide-line">

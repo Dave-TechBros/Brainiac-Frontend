@@ -28,7 +28,7 @@ export default function NetworkPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Network"
+        eyebrow="Network"
         title="My Network"
         description="Manage your professional connections across Brainiac."
         actions={<Link to="/network/requests"><Button variant="outline"><UserPlus className="h-4 w-4" /> Requests {pendingIncoming.length > 0 && <span className="ml-1 rounded-full bg-brand px-1.5 py-0.5 text-[10px] text-white">{pendingIncoming.length}</span>}</Button></Link>}

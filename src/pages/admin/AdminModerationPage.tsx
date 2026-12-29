@@ -30,7 +30,7 @@ export default function AdminModerationPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="03 / Moderation" title="Content moderation" description="Review published posts and ideas. Removal actions will be connected to the backend API." />
+      <PageHeader eyebrow="Moderation" title="Content moderation" description="Review published posts and ideas. Removal actions will be connected to the backend API." />
       <Card className="p-2"><Tabs active={tab} onChange={setTab} tabs={[{ value: 'posts', label: 'Posts', count: posts.data?.items.length }, { value: 'ideas', label: 'Ideas', count: ideas.data?.items.length }]} /></Card>
       <Card className="editorial-frame px-5">
         {tab === 'posts'

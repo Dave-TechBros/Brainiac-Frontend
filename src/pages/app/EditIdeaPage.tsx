@@ -18,7 +18,7 @@ export default function EditIdeaPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="02 / Edit"
+        eyebrow="Edit"
         title="Edit idea"
         description="Update your listing so collaborators see the latest details."
       />

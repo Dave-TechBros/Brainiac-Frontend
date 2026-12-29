@@ -26,7 +26,7 @@ export default function NotificationsPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Activity"
+        eyebrow="Activity"
         title="Notifications"
         description="Stay on top of connections, messages and activity."
         actions={unread ? <Button variant="outline" size="sm" onClick={() => markAll.mutateAsync()} loading={markAll.isPending}><CheckCheck className="h-4 w-4" /> Mark all read</Button> : undefined}

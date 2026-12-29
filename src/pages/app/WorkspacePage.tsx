@@ -32,7 +32,7 @@ export default function WorkspacePage() {
   return (
     <div className="space-y-8">
       <PageHeader
-        eyebrow="03 / Personal hub"
+        eyebrow="Personal hub"
         title="My Workspace"
         description="Your hub for everything you create and follow on Brainiac."
       />

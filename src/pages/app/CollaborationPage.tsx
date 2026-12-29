@@ -15,7 +15,7 @@ export default function CollaborationPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="02 / Workspace"
+        eyebrow="Workspace"
         title="Collaboration"
         description="Opportunities matched to your skills and the roles people are looking for."
       />

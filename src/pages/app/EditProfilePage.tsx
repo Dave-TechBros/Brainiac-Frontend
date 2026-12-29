@@ -58,7 +58,7 @@ export default function EditProfilePage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="01 / Profile" title="Edit profile" description="Help the right people understand who you are and what you’re open to." />
+      <PageHeader eyebrow="Profile" title="Edit profile" description="Help the right people understand who you are and what you’re open to." />
       <Card className="editorial-frame p-5 sm:p-6">
         <form onSubmit={onSubmit} className="space-y-4">
           <div className="grid gap-4 sm:grid-cols-2">

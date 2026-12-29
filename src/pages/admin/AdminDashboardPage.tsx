@@ -22,7 +22,7 @@ export default function AdminDashboardPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="01 / Overview" title="Admin dashboard" description="Platform health and moderation overview. Restricted to administrators." />
+      <PageHeader eyebrow="Overview" title="Admin dashboard" description="Platform health and moderation overview. Restricted to administrators." />
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
         {cards.map((card) => (
           <Link key={card.label} to={card.to} className="block rounded-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">

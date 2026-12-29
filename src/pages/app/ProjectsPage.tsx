@@ -34,7 +34,7 @@ export default function ProjectsPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Workspace"
+        eyebrow="Workspace"
         title="My Projects"
         description="Track the work and collaborations you’re building on Brainiac."
         actions={<Button onClick={() => setAdding((v) => !v)} size="sm"><Plus className="h-4 w-4" /> New project</Button>}

@@ -12,7 +12,7 @@ export default function AdminSponsoredPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="05 / Revenue transparency" title="Sponsored content" description="Manage optional paid visibility. All sponsored items are clearly labeled in the product." />
+      <PageHeader eyebrow="Revenue transparency" title="Sponsored content" description="Manage optional paid visibility. All sponsored items are clearly labeled in the product." />
       <Card className="editorial-frame divide-y divide-line">
         {isLoading ? <p className="p-5 text-sm text-muted">Loading…</p> : campaigns?.length ? campaigns.map((c) => (
           <div key={c.id} className="flex flex-col gap-3 p-5 sm:flex-row sm:items-start sm:justify-between">

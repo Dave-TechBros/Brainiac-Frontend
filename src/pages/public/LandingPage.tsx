@@ -125,7 +125,7 @@ export default function LandingPage() {
         <Reveal>
           <div className="grid gap-8 border-b border-dashed border-line-strong pb-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
             <div>
-              <span className="eyebrow">01 / Why Brainiac exists</span>
+              <span className="eyebrow">Why Brainiac exists</span>
               <h2 className="section-heading mt-4 max-w-2xl text-balance">A professional network with a purpose-built ideas layer.</h2>
             </div>
             <p className="max-w-2xl text-base leading-8 text-muted">Social platforms are noisy. Generic forums hide serious opportunities. Brainiac gives Nigerian builders a focused place to share knowledge, publish ideas clearly, and make the right collaborations easier to find.</p>
@@ -222,7 +222,7 @@ export default function LandingPage() {
         <div className="mx-auto max-w-shell px-4 py-16 sm:px-5 sm:py-20 lg:px-6 lg:py-24">
           <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start lg:gap-14">
             <Reveal>
-              <span className="eyebrow">02 / The ideas marketplace</span>
+              <span className="eyebrow">The ideas marketplace</span>
               <h2 className="section-heading mt-4 text-balance">Turn a promising concept into something collaborators can act on.</h2>
               <p className="mt-5 text-base leading-8 text-muted">Every idea on Brainiac has room for the details that matter — so the right developer, operator, co-founder or investor can understand the opportunity before reaching out.</p>
               <div className="mt-8 space-y-4">
@@ -291,7 +291,7 @@ export default function LandingPage() {
             </div>
           </Reveal>
           <Reveal delay={80} className="flex h-full flex-col justify-center py-1 lg:py-4">
-            <span className="eyebrow">03 / People and place</span>
+            <span className="eyebrow">People and place</span>
             <h2 className="section-heading mt-4 max-w-xl text-balance">Meet collaborators who understand the context.</h2>
             <p className="mt-5 max-w-xl text-base leading-8 text-muted">Discover founders, developers, designers, operators and investors across Nigerian cities — with the skills, industries and collaboration goals that make a conversation worth having.</p>
             <div className="mt-8 grid gap-5 sm:grid-cols-3">
@@ -317,7 +317,7 @@ export default function LandingPage() {
           <Reveal>
             <div className="flex flex-col gap-5 border-b border-dashed border-line-strong pb-8 lg:flex-row lg:items-end lg:justify-between">
               <div className="max-w-2xl">
-                <span className="eyebrow">04 / Opportunities in view</span>
+                <span className="eyebrow">Opportunities in view</span>
                 <h2 className="section-heading mt-4 text-balance">Browse ideas by what you can actually contribute.</h2>
                 <p className="mt-4 text-base leading-7 text-muted">Filter by industry, stage, location and collaboration type. The listings below are sample previews showing how opportunities appear on Brainiac.</p>
               </div>
@@ -392,7 +392,7 @@ export default function LandingPage() {
         <Reveal>
           <div className="mt-14 grid gap-8 border-t border-dashed border-line-strong pt-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
             <div className="max-w-xl">
-              <span className="eyebrow"><Globe2 className="h-3.5 w-3.5" /> 05 / A living community</span>
+              <span className="eyebrow"><Globe2 className="h-3.5 w-3.5" /> A living community</span>
               <h2 className="section-heading mt-4 text-balance">People, ideas and conversations in one place.</h2>
               <p className="mt-4 text-base leading-7 text-muted">Photography from Lagos’ professional community illustrates the kind of collaboration Brainiac is built for. Interface listings shown on this page are sample previews.</p>
               <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-muted"><Search className="h-4 w-4 text-brand" /> Across Nigerian cities</div>
@@ -419,7 +419,7 @@ export default function LandingPage() {
           <Reveal>
             <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
               <div>
-                <span className="eyebrow"><span className="inline-block h-1.5 w-1.5 rounded-full bg-signal" /> 06 / Join the network</span>
+                <span className="eyebrow"><span className="inline-block h-1.5 w-1.5 rounded-full bg-signal" /> Join the network</span>
                 <h2 className="mt-5 max-w-3xl text-3xl font-bold leading-[1.02] tracking-[-0.045em] text-ink sm:text-5xl lg:text-6xl">Start building in public, with the right people.</h2>
               </div>
               <div className="lg:justify-self-end">

@@ -61,7 +61,7 @@ export function LeftSidebar({ messageCount = 0, notificationCount = 0, className
       </div>
 
       <nav className="card p-2.5" aria-label="Main navigation">
-        <p className="eyebrow px-3 pb-2 pt-1">01 / Discover</p>
+        <p className="eyebrow px-3 pb-2 pt-1">Discover</p>
         <div className="space-y-0.5">
           <NavItem to="/home" icon={Home} label="Home" />
           <NavItem to="/explore" icon={Compass} label="Explore" />
@@ -74,7 +74,7 @@ export function LeftSidebar({ messageCount = 0, notificationCount = 0, className
       </nav>
 
       <nav className="card p-2.5" aria-label="Workspace navigation">
-        <p className="eyebrow px-3 pb-2 pt-1">02 / Workspace</p>
+        <p className="eyebrow px-3 pb-2 pt-1">Workspace</p>
         <div className="space-y-0.5">
           <NavItem to="/projects" icon={FolderKanban} label="My Projects" />
           <NavItem to="/collaboration" icon={Handshake} label="Collaboration" />

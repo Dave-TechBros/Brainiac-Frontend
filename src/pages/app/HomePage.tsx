@@ -19,7 +19,7 @@ export default function HomePage() {
       <section className="overflow-hidden rounded-[24px] border border-line bg-surface shadow-card">
         <div className="grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
           <div className="p-5 sm:p-7 lg:p-8">
-            <p className="eyebrow"><span className="inline-block h-1.5 w-1.5 rounded-full bg-signal" /> 01 / Community workspace</p>
+            <p className="eyebrow"><span className="inline-block h-1.5 w-1.5 rounded-full bg-signal" /> Community workspace</p>
             <h1 className="mt-4 max-w-2xl text-3xl font-bold leading-[1.02] tracking-[-0.045em] text-ink sm:text-4xl">
               Good to see you, <span className="text-brand">{firstName}</span>.
             </h1>
@@ -99,7 +99,7 @@ export default function HomePage() {
       {tab === 'posts' && (
         <section className="space-y-4" aria-label="Posts feed">
           <div className="flex items-center justify-between">
-            <p className="eyebrow">02 / Latest posts</p>
+            <p className="eyebrow">Latest posts</p>
             <Link to="/posts" className="inline-flex items-center gap-1 text-xs font-semibold text-brand-ink hover:underline">All posts <ArrowRight className="h-3.5 w-3.5" /></Link>
           </div>
           {posts.isLoading ? (
@@ -125,7 +125,7 @@ export default function HomePage() {
       {tab === 'ideas' && (
         <section className="space-y-4" aria-label="Ideas feed">
           <div className="flex items-center justify-between">
-            <p className="eyebrow">02 / Recommended ideas</p>
+            <p className="eyebrow">Recommended ideas</p>
             <Link to="/ideas" className="inline-flex items-center gap-1 text-xs font-semibold text-brand-ink hover:underline">Ideas Marketplace <ArrowRight className="h-3.5 w-3.5" /></Link>
           </div>
           {ideas.isLoading ? (

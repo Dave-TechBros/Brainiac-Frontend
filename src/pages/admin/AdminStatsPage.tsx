@@ -21,7 +21,7 @@ export default function AdminStatsPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="06 / Statistics" title="Platform statistics" description="Snapshot of activity across the Brainiac network." />
+      <PageHeader eyebrow="Statistics" title="Platform statistics" description="Snapshot of activity across the Brainiac network." />
 
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
         <MetricTile label="Users" value={users.data?.length ?? 0} />

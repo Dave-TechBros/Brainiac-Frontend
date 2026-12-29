@@ -28,7 +28,7 @@ export default function SavedPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Library"
+        eyebrow="Library"
         title="Saved"
         description="Posts and ideas you’ve saved for later."
       />

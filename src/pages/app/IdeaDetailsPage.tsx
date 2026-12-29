@@ -103,22 +103,22 @@ export default function IdeaDetailsPage() {
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="space-y-4">
           <Card className="editorial-frame p-5">
-            <p className="eyebrow">01 / Problem</p>
+            <p className="eyebrow">Problem</p>
             <div className="mt-2 flex items-center gap-2 text-brand-ink"><Target className="h-4 w-4" /><h2 className="section-title">Problem being solved</h2></div>
             <p className="mt-3 whitespace-pre-wrap text-sm leading-7 text-muted">{idea.problem}</p>
           </Card>
           <Card className="editorial-frame p-5">
-            <p className="eyebrow">02 / Solution</p>
+            <p className="eyebrow">Solution</p>
             <div className="mt-2 flex items-center gap-2 text-brand-ink"><Lightbulb className="h-4 w-4" /><h2 className="section-title">Proposed solution</h2></div>
             <p className="mt-3 whitespace-pre-wrap text-sm leading-7 text-muted">{idea.solution}</p>
           </Card>
           <Card className="editorial-frame p-5">
-            <p className="eyebrow">03 / Audience</p>
+            <p className="eyebrow">Audience</p>
             <div className="mt-2 flex items-center gap-2 text-brand-ink"><Users className="h-4 w-4" /><h2 className="section-title">Target audience</h2></div>
             <p className="mt-3 text-sm leading-7 text-muted">{idea.targetAudience}</p>
           </Card>
           <Card className="editorial-frame p-5">
-            <p className="eyebrow">04 / Collaboration</p>
+            <p className="eyebrow">Collaboration</p>
             <div className="mt-2 flex items-center gap-2 text-brand-ink"><Wrench className="h-4 w-4" /><h2 className="section-title">Collaboration needed</h2></div>
             <div className="mt-3 flex flex-wrap gap-2">
               {idea.collaborationTypes.map((type) => <Badge key={type} tone="brand">{collabLabel[type]}</Badge>)}
@@ -130,7 +130,7 @@ export default function IdeaDetailsPage() {
           </Card>
 
           <Card className="editorial-frame p-5">
-            <p className="eyebrow">05 / Discussion</p>
+            <p className="eyebrow">Discussion</p>
             <h2 className="section-title mt-2">Discussion</h2>
             <p className="mt-1 text-sm text-muted">Ask questions or share a perspective. Keep it constructive.</p>
             <div className="mt-4 section-rule pt-4">

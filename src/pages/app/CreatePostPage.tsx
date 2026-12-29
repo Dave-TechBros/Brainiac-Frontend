@@ -12,7 +12,7 @@ export default function CreatePostPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Create"
+        eyebrow="Create"
         title="Create"
         description="Share an insight or publish a structured business idea."
       />

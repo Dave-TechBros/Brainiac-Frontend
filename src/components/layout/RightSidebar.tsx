@@ -15,7 +15,7 @@ export function RightSidebar() {
       <Card className="editorial-frame p-4">
         <div className="mb-3 flex items-end justify-between gap-2">
           <div>
-            <p className="eyebrow">01 / Grow your network</p>
+            <p className="eyebrow">Grow your network</p>
             <h2 className="section-title mt-1.5">Suggested connections</h2>
           </div>
           <Link to="/network" className="shrink-0 text-xs font-semibold text-brand-ink hover:underline">See all</Link>
@@ -36,7 +36,7 @@ export function RightSidebar() {
       <Card className="editorial-frame p-4">
         <div className="mb-3 flex items-end justify-between gap-2">
           <div>
-            <p className="eyebrow inline-flex items-center gap-1.5"><TrendingUp className="h-3.5 w-3.5 text-brand" /> 02 / Opportunity signals</p>
+            <p className="eyebrow inline-flex items-center gap-1.5"><TrendingUp className="h-3.5 w-3.5 text-brand" /> Opportunity signals</p>
             <h2 className="section-title mt-1.5">Trending ideas</h2>
           </div>
           <Link to="/ideas" className="shrink-0 text-xs font-semibold text-brand-ink hover:underline">Explore</Link>
@@ -55,7 +55,7 @@ export function RightSidebar() {
       </Card>
 
       <Card className="p-4">
-        <p className="eyebrow inline-flex items-center gap-1.5"><Sparkles className="h-3.5 w-3.5 text-signal" /> 03 / Topics</p>
+        <p className="eyebrow inline-flex items-center gap-1.5"><Sparkles className="h-3.5 w-3.5 text-signal" /> Topics</p>
         <h2 className="section-title mt-1.5">Trending topics</h2>
         <div className="mt-3 flex flex-wrap gap-2">
           {TRENDING_TOPICS.map((topic) => (

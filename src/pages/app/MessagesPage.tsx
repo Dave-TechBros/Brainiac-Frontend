@@ -53,7 +53,7 @@ export default function MessagesPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Inbox"
+        eyebrow="Inbox"
         title="Messages"
         description="Connect and follow up on opportunities."
       />

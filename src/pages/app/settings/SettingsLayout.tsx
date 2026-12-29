@@ -15,7 +15,7 @@ const sections = [
 export default function SettingsLayout() {
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="01 / Preferences" title="Settings" description="Manage your account, privacy and preferences." />
+      <PageHeader eyebrow="Preferences" title="Settings" description="Manage your account, privacy and preferences." />
       <div className="grid gap-5 lg:grid-cols-[240px_minmax(0,1fr)]">
         <nav className="card editorial-frame flex gap-1 overflow-x-auto p-2 lg:flex-col lg:overflow-visible" aria-label="Settings sections">
           <p className="eyebrow hidden px-3 pb-2 pt-2 lg:block">Sections</p>

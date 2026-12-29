@@ -18,7 +18,7 @@ export default function EditPostPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="02 / Edit"
+        eyebrow="Edit"
         title="Edit post"
         description="Make changes to your post."
       />

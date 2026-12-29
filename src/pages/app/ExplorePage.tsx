@@ -40,7 +40,7 @@ export default function ExplorePage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Discover"
+        eyebrow="Discover"
         title="Explore"
         description="Search people, ideas, skills and opportunities across Brainiac."
       />
@@ -96,7 +96,7 @@ export default function ExplorePage() {
 
           {(tab === 'all' || tab === 'people') && (
             <Card className="editorial-frame p-5">
-              <p className="eyebrow">02 / People</p>
+              <p className="eyebrow">People</p>
               <h2 className="section-title mt-1.5">People</h2>
               <div className="mt-4 section-rule space-y-4 pt-4">
                 {result.users.length ? result.users.map((user) => <UserCard key={user.id} user={user} action="connect" />) : <p className="text-sm text-muted">No people matched “{activeQuery}”.</p>}
@@ -106,7 +106,7 @@ export default function ExplorePage() {
 
           {(tab === 'all' || tab === 'ideas') && (
             <div className="space-y-3">
-              <p className="eyebrow">03 / Ideas</p>
+              <p className="eyebrow">Ideas</p>
               <h2 className="section-title">Ideas</h2>
               {result.ideas.length ? result.ideas.map((idea) => <IdeaCard key={idea.id} idea={idea} />) : <Card className="p-5 text-sm text-muted">No ideas matched “{activeQuery}”.</Card>}
             </div>
@@ -114,7 +114,7 @@ export default function ExplorePage() {
 
           {(tab === 'all' || tab === 'posts') && (
             <div className="space-y-3">
-              <p className="eyebrow">04 / Posts</p>
+              <p className="eyebrow">Posts</p>
               <h2 className="section-title">Posts</h2>
               {result.posts.length ? result.posts.map((post) => <PostCard key={post.id} post={post} />) : <Card className="p-5 text-sm text-muted">No posts matched “{activeQuery}”.</Card>}
             </div>
@@ -122,7 +122,7 @@ export default function ExplorePage() {
 
           {result.topics.length > 0 && tab === 'all' && (
             <Card className="editorial-frame p-5">
-              <p className="eyebrow">05 / Topics</p>
+              <p className="eyebrow">Topics</p>
               <h2 className="section-title mt-1.5">Topics</h2>
               <div className="mt-3 flex flex-wrap gap-2">
                 {result.topics.map((topic) => (
@@ -137,7 +137,7 @@ export default function ExplorePage() {
           <div className="space-y-3">
             <div className="flex items-end justify-between gap-2">
               <div>
-                <p className="eyebrow">02 / Ideas to explore</p>
+                <p className="eyebrow">Ideas to explore</p>
                 <h2 className="section-title mt-1.5">Ideas to explore</h2>
               </div>
               <Link to="/ideas" className="text-sm font-semibold text-brand-ink hover:underline">Open marketplace</Link>
@@ -147,7 +147,7 @@ export default function ExplorePage() {
           </div>
 
           <Card className="editorial-frame p-5">
-            <p className="eyebrow">03 / People to connect with</p>
+            <p className="eyebrow">People to connect with</p>
             <h2 className="section-title mt-1.5">People to connect with</h2>
             <div className="mt-4 section-rule grid gap-4 pt-4 sm:grid-cols-2">
               {suggested.data?.map((user) => <UserCard key={user.id} user={user} action="connect" />)}
@@ -155,7 +155,7 @@ export default function ExplorePage() {
           </Card>
 
           <div className="space-y-3">
-            <p className="eyebrow">04 / Recent posts</p>
+            <p className="eyebrow">Recent posts</p>
             <h2 className="section-title">Recent posts</h2>
             {posts.data?.items.slice(0, 3).map((post) => <PostCard key={post.id} post={post} />)}
           </div>

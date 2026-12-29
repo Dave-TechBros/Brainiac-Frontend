@@ -23,14 +23,14 @@ export default function IdeasPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="01 / Opportunity marketplace"
+        eyebrow="Opportunity marketplace"
         title="Ideas Marketplace"
         description="Discover business ideas, opportunities and collaborations across Nigeria."
         actions={<Link to="/ideas/new" className="shrink-0"><Button variant="idea"><Plus className="h-4 w-4" /> Publish idea</Button></Link>}
       />
 
       <div className="soft-panel editorial-frame p-4 sm:p-5">
-        <p className="eyebrow"><span className="inline-block h-1.5 w-1.5 rounded-full bg-signal" /> 02 / Filter opportunities</p>
+        <p className="eyebrow"><span className="inline-block h-1.5 w-1.5 rounded-full bg-signal" /> Filter opportunities</p>
         <form onSubmit={(e) => { e.preventDefault(); setSearch(q.trim()) }} className="mt-3 flex gap-2">
           <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search ideas by title, problem, skill or industry..." aria-label="Search ideas" />
           <Button type="submit">Search</Button>
@@ -57,7 +57,7 @@ export default function IdeasPage() {
       </Card>
 
       <section className="space-y-4" aria-label="Ideas results">
-        <p className="eyebrow">03 / Results · {ideas.data?.total ?? '—'} opportunities</p>
+        <p className="eyebrow">Results · {ideas.data?.total ?? '—'} opportunities</p>
         {ideas.isLoading ? (
           Array.from({ length: 3 }).map((_, i) => <Card key={i} className="editorial-frame p-5 space-y-3"><Skeleton className="h-5 w-24" /><Skeleton className="h-6 w-3/4" /><Skeleton className="h-4 w-full" /><Skeleton className="h-4 w-2/3" /></Card>)
         ) : ideas.data?.items.length ? (

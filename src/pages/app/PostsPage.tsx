@@ -10,7 +10,7 @@ export default function PostsPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        eyebrow="02 / Community"
+        eyebrow="Community"
         title="Posts"
         description="Professional insights and updates from the Brainiac community."
         actions={<Link to="/create?type=post"><Button><PenSquare className="h-4 w-4" /> Create post</Button></Link>}

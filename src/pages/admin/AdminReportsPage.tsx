@@ -14,7 +14,7 @@ export default function AdminReportsPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="04 / Safety" title="Reports" description="Triage community reports and update their status." />
+      <PageHeader eyebrow="Safety" title="Reports" description="Triage community reports and update their status." />
       <Card className="editorial-frame divide-y divide-line">
         {isLoading ? <p className="p-5 text-sm text-muted">Loading…</p> : reports?.length ? reports.map((report) => (
           <div key={report.id} className="flex flex-col gap-3 p-5 sm:flex-row sm:items-start sm:justify-between">

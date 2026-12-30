@@ -10,7 +10,7 @@ export default function PrivacySettingsPage() {
   const update = useUpdateSettings()
 
   if (!user) return null
-  const settings = user.settings
+  const settings = user.settings ?? { emailNotifications:true,messageNotifications:true,connectionNotifications:true,ideaDigest:true,profileVisibility:'public',showEmail:false,showConnections:true,allowMessagesFrom:'everyone',reducedMotion:false,highContrast:false,compactDensity:false,fontSize:'normal',theme:'system' } as UserSettings
 
   const patch = async (next: Partial<UserSettings>) => {
     try {

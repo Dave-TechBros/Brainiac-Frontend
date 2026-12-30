@@ -9,7 +9,7 @@ export default function NotificationSettingsPage() {
   const { notify } = useToast()
   const update = useUpdateSettings()
   if (!user) return null
-  const s = user.settings
+  const s = user.settings ?? { emailNotifications:true,messageNotifications:true,connectionNotifications:true,ideaDigest:true,profileVisibility:'public',showEmail:false,showConnections:true,allowMessagesFrom:'everyone',reducedMotion:false,highContrast:false,compactDensity:false,fontSize:'normal',theme:'system' } as UserSettings
 
   const patch = async (next: Partial<UserSettings>) => {
     const updated = await update.mutateAsync({ id: user.id, patch: next })

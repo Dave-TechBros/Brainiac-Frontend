@@ -9,13 +9,13 @@ export default function AccessibilitySettingsPage() {
   const { notify } = useToast()
   const update = useUpdateSettings()
   if (!user) return null
-  const s = user.settings
+  const s = user.settings ?? { reducedMotion:false, highContrast:false, compactDensity:false, fontSize:'normal' } as UserSettings
 
   const patch = async (next: Partial<UserSettings>) => {
     const updated = await update.mutateAsync({ id: user.id, patch: next })
     setUser({ ...user, settings: updated })
     document.documentElement.classList.toggle('high-contrast', Boolean(updated.highContrast))
-    document.documentElement.dataset.fontSize = updated.fontSize
+    document.documentElement.dataset.fontSize = updated.fontSize ?? 'normal'
     notify('Accessibility preference updated')
   }
 
@@ -31,7 +31,7 @@ export default function AccessibilitySettingsPage() {
       <Switch checked={s.compactDensity} onChange={(v) => patch({ compactDensity: v })} label="Compact density" description="Show more content per screen." />
       <div className="pt-3">
         <label htmlFor="accessibility-text-size" className="field-label">Text size</label>
-        <Select id="accessibility-text-size" value={s.fontSize} onChange={(e) => patch({ fontSize: e.target.value as UserSettings['fontSize'] })}>
+        <Select id="accessibility-text-size" value={s.fontSize ?? 'normal'} onChange={(e) => patch({ fontSize: e.target.value as UserSettings['fontSize'] })}>
           <option value="normal">Normal</option>
           <option value="large">Large</option>
         </Select>
